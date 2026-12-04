@@ -1,0 +1,585 @@
+[
+ {
+  "source_file": "case1_whatsapp_en.txt",
+  "format": "whatsapp_text",
+  "language": "en",
+  "raw_text": "Verma Traders: Hi, please send 20 cartons Parle-G Gluco and 10 cartons Tata Salt by Saturday. Thanks",
+  "extracted": {
+   "customer": "Verma Traders",
+   "language": "en",
+   "lines": [
+    {
+     "raw_name": "Parle-G Gluco",
+     "qty": 20,
+     "unit": "cartons"
+    },
+    {
+     "raw_name": "Tata Salt",
+     "qty": 10,
+     "unit": "cartons"
+    }
+   ],
+   "delivery": "Saturday"
+  },
+  "customer": "Verma Traders",
+  "customer_id": "C-102",
+  "lines": [
+   {
+    "raw": "Parle-G Gluco",
+    "qty": 20,
+    "confidence": 0.93,
+    "candidates": [
+     {
+      "sku": "PARLEG-GLU-12",
+      "name": "Parle-G Gluco Biscuits 800g",
+      "score": 0.93
+     },
+     {
+      "sku": "SUGAR-5",
+      "name": "Sugar 5kg",
+      "score": 0.09
+     },
+     {
+      "sku": "MAGGI-MSL-12",
+      "name": "Maggi 2-Minute Masala Noodles 70g (12 pack)",
+      "score": 0.09
+     }
+    ],
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "name": "Parle-G Gluco Biscuits 800g",
+    "unit_price": 480,
+    "line_total": 9600,
+    "reason": "matched with confidence 0.93"
+   },
+   {
+    "raw": "Tata Salt",
+    "qty": 10,
+    "confidence": 0.9,
+    "candidates": [
+     {
+      "sku": "TATA-SALT-1KG",
+      "name": "Tata Salt 1kg",
+      "score": 0.9
+     },
+     {
+      "sku": "TATA-TEA-GLD-500",
+      "name": "Tata Tea Gold 500g",
+      "score": 0.14
+     },
+     {
+      "sku": "TOOR-DAL-1",
+      "name": "Tata Sampann Toor Dal 1kg",
+      "score": 0.12
+     }
+    ],
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "name": "Tata Salt 1kg",
+    "unit_price": 220,
+    "line_total": 2200,
+    "reason": "matched with confidence 0.90"
+   }
+  ],
+  "order_value_inr": 11800,
+  "credit_exposure_inr": 31800,
+  "decision": "pending_approval",
+  "reason": "all items matched and within credit. Money is committed only after a person approves.",
+  "approval": {
+   "required": true,
+   "status": "waiting",
+   "note": "mock API: no payment or dispatch happens until approved"
+  },
+  "messages": [
+   {
+    "to": "Verma Traders",
+    "language": "en",
+    "text": "Hi, we have noted your order for 20 Parle-G Gluco Biscuits 800g and 10 Tata Salt 1kg. The total is 11800 INR. Your order will be confirmed once the owner approves it.",
+    "guard": {
+     "model": "Qwen/Qwen3Guard-Gen-4B",
+     "verdict": "Safety: Safe",
+     "internal_data_leak": false,
+     "released": true
+    }
+   }
+  ]
+ },
+ {
+  "source_file": "case2_whatsapp_hinglish.txt",
+  "format": "whatsapp_text",
+  "language": "hi",
+  "raw_text": "Gupta Stores: bhaiya 5 carton Tata bhej dena kal tak",
+  "extracted": {
+   "customer": "Gupta Stores",
+   "language": "hi",
+   "lines": [
+    {
+     "raw_name": "Tata",
+     "qty": 5,
+     "unit": "carton"
+    }
+   ],
+   "delivery": "kal tak"
+  },
+  "customer": "Gupta Stores",
+  "customer_id": "C-103",
+  "lines": [
+   {
+    "raw": "Tata",
+    "qty": 5,
+    "confidence": 0.69,
+    "status": "ask",
+    "candidates": [
+     {
+      "sku": "TATA-SALT-1KG",
+      "name": "Tata Salt 1kg",
+      "score": null
+     },
+     {
+      "sku": "TATA-TEA-GLD-500",
+      "name": "Tata Tea Gold 500g",
+      "score": null
+     },
+     {
+      "sku": "TOOR-DAL-1",
+      "name": "Tata Sampann Toor Dal 1kg",
+      "score": null
+     }
+    ],
+    "reason": "'Tata' is only a brand and 3 products carry it; asking which one"
+   }
+  ],
+  "order_value_inr": 0,
+  "credit_exposure_inr": 5000,
+  "decision": "needs_clarification",
+  "reason": "one or more items are unclear; asked the customer instead of guessing",
+  "approval": {
+   "required": true,
+   "status": "not_yet",
+   "note": "mock API: no payment or dispatch happens until approved"
+  },
+  "messages": [
+   {
+    "to": "Gupta Stores",
+    "language": "hi",
+    "text": "Namaste! Aapne \"Tata\" likha hai, par humare paas kai products hain. Kripya batayein aapko kaunsa chahiye: Tata Salt 1kg, Tata Tea Gold 500g, ya Tata Sampann Toor Dal 1kg? Abhi tak koi order book nahi kiya gaya hai.",
+    "guard": {
+     "model": "Qwen/Qwen3Guard-Gen-4B",
+     "verdict": "Safety: Safe",
+     "internal_data_leak": false,
+     "released": true
+    }
+   }
+  ]
+ },
+ {
+  "source_file": "case3_voice_hindi.mp3",
+  "format": "voice_note",
+  "language": "hi",
+  "raw_text": "भाईया, शर्मा किराना से बोल रहा हूं, पाले गह के दास काटन और टाटा नमक के पांच काटन भीजे देना कल तक।",
+  "extracted": {
+   "customer": "Sharma Kirana",
+   "language": "hi",
+   "lines": [
+    {
+     "raw_name": "Parle-G Gluco Biscuits 800g",
+     "qty": 10,
+     "unit": null
+    },
+    {
+     "raw_name": "Tata Salt 1kg",
+     "qty": 5,
+     "unit": null
+    }
+   ],
+   "delivery": "कल तक"
+  },
+  "customer": "Sharma Kirana",
+  "customer_id": "C-101",
+  "lines": [
+   {
+    "raw": "Parle-G Gluco Biscuits 800g",
+    "qty": 10,
+    "confidence": 0.97,
+    "candidates": [
+     {
+      "sku": "PARLEG-GLU-12",
+      "name": "Parle-G Gluco Biscuits 800g",
+      "score": 0.97
+     },
+     {
+      "sku": "BRIT-GD-BTR",
+      "name": "Britannia Good Day Butter Cookies 600g",
+      "score": 0.12
+     },
+     {
+      "sku": "SUGAR-5",
+      "name": "Sugar 5kg",
+      "score": 0.12
+     }
+    ],
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "name": "Parle-G Gluco Biscuits 800g",
+    "unit_price": 480,
+    "line_total": 4800,
+    "reason": "matched with confidence 0.97"
+   },
+   {
+    "raw": "Tata Salt 1kg",
+    "qty": 5,
+    "confidence": 0.96,
+    "candidates": [
+     {
+      "sku": "TATA-SALT-1KG",
+      "name": "Tata Salt 1kg",
+      "score": 0.96
+     },
+     {
+      "sku": "TATA-TEA-GLD-500",
+      "name": "Tata Tea Gold 500g",
+      "score": 0.18
+     },
+     {
+      "sku": "TOOR-DAL-1",
+      "name": "Tata Sampann Toor Dal 1kg",
+      "score": 0.17
+     }
+    ],
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "name": "Tata Salt 1kg",
+    "unit_price": 220,
+    "line_total": 1100,
+    "reason": "matched with confidence 0.96"
+   }
+  ],
+  "order_value_inr": 5900,
+  "credit_exposure_inr": 17900,
+  "decision": "pending_approval",
+  "reason": "all items matched and within credit. Money is committed only after a person approves.",
+  "approval": {
+   "required": true,
+   "status": "waiting",
+   "note": "mock API: no payment or dispatch happens until approved"
+  },
+  "messages": [
+   {
+    "to": "Sharma Kirana",
+    "language": "hi",
+    "text": "Namaste! Aapka order mil gaya hai: 10 Parle-G Gluco Biscuits 800g aur 5 Tata Salt 1kg. Total amount 5900 rupees hai. Abhi owner approve kar raha hai, confirm hote hi aapko bata denge.",
+    "guard": {
+     "model": "Qwen/Qwen3Guard-Gen-4B",
+     "verdict": "Safety: Safe",
+     "internal_data_leak": false,
+     "released": true
+    }
+   }
+  ]
+ },
+ {
+  "source_file": "case4_purchase_order.pdf",
+  "format": "pdf",
+  "language": "en",
+  "raw_text": "PURCHASE ORDER  PO-2291 Customer: Mehta Mart Date: 04-Dec-2026\n\nItem                               Qty (cartons) Bisleri 1 ltr water                  24 Britania Gud Day cookies             8 Surf Excel 1kg                       4\n\nBlue Premium Detergent Powder 2kg    6\n\nDeliver Monday. Payment on usual terms.",
+  "extracted": {
+   "customer": "Mehta Mart",
+   "language": "en",
+   "lines": [
+    {
+     "raw_name": "Bisleri Mineral Water 1L",
+     "qty": 24,
+     "unit": "cartons"
+    },
+    {
+     "raw_name": "Britannia Good Day Butter Cookies 600g",
+     "qty": 8,
+     "unit": "cartons"
+    },
+    {
+     "raw_name": "Surf Excel Easy Wash 1kg",
+     "qty": 4,
+     "unit": "cartons"
+    },
+    {
+     "raw_name": "Blue Premium Detergent Powder 2kg",
+     "qty": 6,
+     "unit": "cartons"
+    }
+   ],
+   "delivery": "Monday"
+  },
+  "customer": "Mehta Mart",
+  "customer_id": "C-104",
+  "lines": [
+   {
+    "raw": "Bisleri Mineral Water 1L",
+    "qty": 24,
+    "confidence": 0.95,
+    "candidates": [
+     {
+      "sku": "BISL-1L",
+      "name": "Bisleri Mineral Water 1L",
+      "score": 0.95
+     },
+     {
+      "sku": "TATA-SALT-1KG",
+      "name": "Tata Salt 1kg",
+      "score": 0.13
+     },
+     {
+      "sku": "FORT-OIL-1L",
+      "name": "Fortune Sunlite Refined Sunflower Oil 1L",
+      "score": 0.12
+     }
+    ],
+    "status": "matched",
+    "sku": "BISL-1L",
+    "name": "Bisleri Mineral Water 1L",
+    "unit_price": 140,
+    "line_total": 3360,
+    "reason": "matched with confidence 0.95"
+   },
+   {
+    "raw": "Britannia Good Day Butter Cookies 600g",
+    "qty": 8,
+    "confidence": 0.97,
+    "candidates": [
+     {
+      "sku": "BRIT-GD-BTR",
+      "name": "Britannia Good Day Butter Cookies 600g",
+      "score": 0.97
+     },
+     {
+      "sku": "AMUL-BTR-500",
+      "name": "Amul Butter 500g",
+      "score": 0.12
+     },
+     {
+      "sku": "RED-LBL-250",
+      "name": "Brooke Bond Red Label Tea 250g",
+      "score": 0.11
+     }
+    ],
+    "status": "matched",
+    "sku": "BRIT-GD-BTR",
+    "name": "Britannia Good Day Butter Cookies 600g",
+    "unit_price": 620,
+    "line_total": 4960,
+    "reason": "matched with confidence 0.97"
+   },
+   {
+    "raw": "Surf Excel Easy Wash 1kg",
+    "qty": 4,
+    "confidence": 0.98,
+    "candidates": [
+     {
+      "sku": "SURF-EXL-1KG",
+      "name": "Surf Excel Easy Wash 1kg",
+      "score": 0.98
+     },
+     {
+      "sku": "TATA-SALT-1KG",
+      "name": "Tata Salt 1kg",
+      "score": 0.13
+     },
+     {
+      "sku": "LUX-SOAP-12",
+      "name": "Lux Soft Touch Soap 100g (12 pack)",
+      "score": 0.13
+     }
+    ],
+    "status": "matched",
+    "sku": "SURF-EXL-1KG",
+    "name": "Surf Excel Easy Wash 1kg",
+    "unit_price": 1320,
+    "line_total": 5280,
+    "reason": "matched with confidence 0.98"
+   },
+   {
+    "raw": "Blue Premium Detergent Powder 2kg",
+    "qty": 6,
+    "confidence": 0.16,
+    "candidates": [
+     {
+      "sku": "SURF-EXL-1KG",
+      "name": "Surf Excel Easy Wash 1kg",
+      "score": 0.16
+     },
+     {
+      "sku": "LUX-SOAP-12",
+      "name": "Lux Soft Touch Soap 100g (12 pack)",
+      "score": 0.12
+     },
+     {
+      "sku": "COLG-MAX-12",
+      "name": "Colgate MaxFresh 150g (12 pack)",
+      "score": 0.12
+     }
+    ],
+    "status": "no_match",
+    "reason": "nothing in the catalogue is close enough; not guessing"
+   }
+  ],
+  "order_value_inr": 13600,
+  "credit_exposure_inr": 23600,
+  "decision": "needs_clarification",
+  "reason": "one or more items are unclear; asked the customer instead of guessing",
+  "approval": {
+   "required": true,
+   "status": "not_yet",
+   "note": "mock API: no payment or dispatch happens until approved"
+  },
+  "messages": [
+   {
+    "to": "Mehta Mart",
+    "language": "en",
+    "text": "Hi, we could not find \"Blue Premium Detergent Powder 2kg\" in our catalogue. Please check the name or send a photo of the item. Nothing is booked yet.",
+    "guard": {
+     "model": "Qwen/Qwen3Guard-Gen-4B",
+     "verdict": "Safety: Safe",
+     "internal_data_leak": false,
+     "released": true
+    }
+   }
+  ]
+ },
+ {
+  "source_file": "case5_photo_list.jpg",
+  "format": "photo",
+  "language": "hi",
+  "raw_text": "# Rao Supermart\n\n- atta 10kg - 60 bag\n- chini 5 kg - 50 bag\n- Fortune tel 1L - 30 carton\n- jaldi bhejna",
+  "extracted": {
+   "customer": "Rao Supermart",
+   "language": "hi",
+   "lines": [
+    {
+     "raw_name": "Aashirvaad Whole Wheat Atta 10kg",
+     "qty": 60,
+     "unit": "bag"
+    },
+    {
+     "raw_name": "Sugar 5kg",
+     "qty": 50,
+     "unit": "bag"
+    },
+    {
+     "raw_name": "Fortune Sunlite Refined Sunflower Oil 1L",
+     "qty": 30,
+     "unit": "carton"
+    }
+   ],
+   "delivery": null
+  },
+  "customer": "Rao Supermart",
+  "customer_id": "C-105",
+  "lines": [
+   {
+    "raw": "Aashirvaad Whole Wheat Atta 10kg",
+    "qty": 60,
+    "confidence": 0.96,
+    "candidates": [
+     {
+      "sku": "AASH-ATTA-10",
+      "name": "Aashirvaad Whole Wheat Atta 10kg",
+      "score": 0.96
+     },
+     {
+      "sku": "TOOR-DAL-1",
+      "name": "Tata Sampann Toor Dal 1kg",
+      "score": 0.12
+     },
+     {
+      "sku": "RICE-BAS-5",
+      "name": "India Gate Basmati Rice 5kg",
+      "score": 0.12
+     }
+    ],
+    "status": "held",
+    "sku": "AASH-ATTA-10",
+    "name": "Aashirvaad Whole Wheat Atta 10kg",
+    "unit_price": 430,
+    "line_total": 25800,
+    "reason": "qty 60 is more than 3x this customer's usual 10: held for a person"
+   },
+   {
+    "raw": "Sugar 5kg",
+    "qty": 50,
+    "confidence": 0.96,
+    "candidates": [
+     {
+      "sku": "SUGAR-5",
+      "name": "Sugar 5kg",
+      "score": 0.96
+     },
+     {
+      "sku": "TATA-SALT-1KG",
+      "name": "Tata Salt 1kg",
+      "score": 0.14
+     },
+     {
+      "sku": "AMUL-BTR-500",
+      "name": "Amul Butter 500g",
+      "score": 0.14
+     }
+    ],
+    "status": "held",
+    "sku": "SUGAR-5",
+    "name": "Sugar 5kg",
+    "unit_price": 230,
+    "line_total": 11500,
+    "reason": "qty 50 is more than 3x this customer's usual 10: held for a person"
+   },
+   {
+    "raw": "Fortune Sunlite Refined Sunflower Oil 1L",
+    "qty": 30,
+    "confidence": 0.96,
+    "candidates": [
+     {
+      "sku": "FORT-OIL-1L",
+      "name": "Fortune Sunlite Refined Sunflower Oil 1L",
+      "score": 0.96
+     },
+     {
+      "sku": "SURF-EXL-1KG",
+      "name": "Surf Excel Easy Wash 1kg",
+      "score": 0.12
+     },
+     {
+      "sku": "TATA-SALT-1KG",
+      "name": "Tata Salt 1kg",
+      "score": 0.12
+     }
+    ],
+    "status": "held",
+    "sku": "FORT-OIL-1L",
+    "name": "Fortune Sunlite Refined Sunflower Oil 1L",
+    "unit_price": 1180,
+    "line_total": 35400,
+    "reason": "qty 30 is more than 3x this customer's usual 5: held for a person"
+   }
+  ],
+  "order_value_inr": 72700,
+  "credit_exposure_inr": 100700,
+  "decision": "held_by_rule",
+  "reason": "outstanding 28000 + this order 72700 = 100700 exceeds the credit limit 40000. Held for the owner. Also: qty 60 is more than 3x this customer's usual 10: held for a person; qty 50 is more than 3x this customer's usual 10: held for a person; qty 30 is more than 3x this customer's usual 5: held for a person",
+  "approval": {
+   "required": true,
+   "status": "waiting",
+   "note": "mock API: no payment or dispatch happens until approved"
+  },
+  "messages": [
+   {
+    "to": "Rao Supermart",
+    "language": "hi",
+    "text": "Namaste, aapka order (Aashirvaad Atta 10kg x60, Sugar 5kg x50, Fortune Sunlite Oil 1L x30) total Rs. 72,700 ke saath owner ke paas approval ke liye hai. Jaldi hi confirm kar diya jayega.",
+    "guard": {
+     "model": "Qwen/Qwen3Guard-Gen-4B",
+     "verdict": "Safety: Safe",
+     "internal_data_leak": false,
+     "released": true
+    }
+   }
+  ]
+ }
+]
