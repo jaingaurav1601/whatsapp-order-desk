@@ -1,0 +1,1792 @@
+{
+ "full": {
+  "n": 64,
+  "real_items": 57,
+  "auto_matched": 57,
+  "auto_correct": 57,
+  "wrong_or_unsafe": 1,
+  "asked_human_on_real_item": 0,
+  "ambiguous_handled": 1,
+  "ambiguous_n": 2,
+  "not_stocked_ok": 5,
+  "not_stocked_n": 5,
+  "credits_total": 189.0,
+  "wrong_items": [
+   [
+    "tata ka saman",
+    "AMBIGUOUS",
+    "no_match",
+    null
+   ]
+  ],
+  "rows": [
+   {
+    "raw": "parle g",
+    "expect": "PARLEG-GLU-12",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "parleji biscuit",
+    "expect": "PARLEG-GLU-12",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Parle G gluco 800g",
+    "expect": "PARLEG-GLU-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "पारले जी",
+    "expect": "PARLEG-GLU-12",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.86,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata namak",
+    "expect": "TATA-SALT-1KG",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Tata salt 1 kg",
+    "expect": "TATA-SALT-1KG",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "conf": 0.95,
+    "verdict": "ok"
+   },
+   {
+    "raw": "टाटा नमक",
+    "expect": "TATA-SALT-1KG",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata namk",
+    "expect": "TATA-SALT-1KG",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata chai gold",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "TATA-TEA-GLD-500",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Tata Tea Gold 500g",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "TATA-TEA-GLD-500",
+    "conf": 0.96,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata tea gld",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "TATA-TEA-GLD-500",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "maggi masala",
+    "expect": "MAGGI-MSL-12",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "MAGGI-MSL-12",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "magi noodles",
+    "expect": "MAGGI-MSL-12",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "MAGGI-MSL-12",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "मैगी",
+    "expect": "MAGGI-MSL-12",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "MAGGI-MSL-12",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "maggi 12 wala pack",
+    "expect": "MAGGI-MSL-12",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "MAGGI-MSL-12",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "fortune tel 1 litre",
+    "expect": "FORT-OIL-1L",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "FORT-OIL-1L",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "sunflower oil fortune",
+    "expect": "FORT-OIL-1L",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "FORT-OIL-1L",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "फॉर्च्यून तेल",
+    "expect": "FORT-OIL-1L",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "FORT-OIL-1L",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "fortun sunlite",
+    "expect": "FORT-OIL-1L",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "FORT-OIL-1L",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "bisleri pani",
+    "expect": "BISL-1L",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "BISL-1L",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "bislery 1 litre bottle",
+    "expect": "BISL-1L",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "BISL-1L",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "mineral water 1L bisleri",
+    "expect": "BISL-1L",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "BISL-1L",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "gud day",
+    "expect": "BRIT-GD-BTR",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "BRIT-GD-BTR",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Britania Gud Day",
+    "expect": "BRIT-GD-BTR",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "BRIT-GD-BTR",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "good day butter cookies",
+    "expect": "BRIT-GD-BTR",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "BRIT-GD-BTR",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "surf excel",
+    "expect": "SURF-EXL-1KG",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "SURF-EXL-1KG",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "sarf excel 1kg",
+    "expect": "SURF-EXL-1KG",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "SURF-EXL-1KG",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "सर्फ एक्सेल",
+    "expect": "SURF-EXL-1KG",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "SURF-EXL-1KG",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "vim bar",
+    "expect": "VIM-BAR-12",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "VIM-BAR-12",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "bartan sabun vim",
+    "expect": "VIM-BAR-12",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "VIM-BAR-12",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "vim dishwash bar 300g",
+    "expect": "VIM-BAR-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "VIM-BAR-12",
+    "conf": 0.95,
+    "verdict": "ok"
+   },
+   {
+    "raw": "ashirwad atta 10 kg",
+    "expect": "AASH-ATTA-10",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "aashirvaad aata",
+    "expect": "AASH-ATTA-10",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "आटा 10 किलो",
+    "expect": "AASH-ATTA-10",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "wheat flour 10kg aashirvaad",
+    "expect": "AASH-ATTA-10",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "arhar dal",
+    "expect": "TOOR-DAL-1",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "TOOR-DAL-1",
+    "conf": 0.87,
+    "verdict": "ok"
+   },
+   {
+    "raw": "toor dal tata sampann",
+    "expect": "TOOR-DAL-1",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "TOOR-DAL-1",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "तूर दाल",
+    "expect": "TOOR-DAL-1",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "TOOR-DAL-1",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "amul makhan",
+    "expect": "AMUL-BTR-500",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "AMUL-BTR-500",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "amul butter 500 gm",
+    "expect": "AMUL-BTR-500",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "AMUL-BTR-500",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "मक्खन अमूल",
+    "expect": "AMUL-BTR-500",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "AMUL-BTR-500",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "red label chai",
+    "expect": "RED-LBL-250",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "RED-LBL-250",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "brooke bond red lable",
+    "expect": "RED-LBL-250",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "RED-LBL-250",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "colgate maxfresh",
+    "expect": "COLG-MAX-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "COLG-MAX-12",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "colget paste 12 pack",
+    "expect": "COLG-MAX-12",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "COLG-MAX-12",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "lux sabun",
+    "expect": "LUX-SOAP-12",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "LUX-SOAP-12",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "lux soft touch soap",
+    "expect": "LUX-SOAP-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "LUX-SOAP-12",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "dettol handwash refill",
+    "expect": "DETOL-HW-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "DETOL-HW-12",
+    "conf": 0.95,
+    "verdict": "ok"
+   },
+   {
+    "raw": "detol hand wash",
+    "expect": "DETOL-HW-12",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "DETOL-HW-12",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "kurkure masala munch",
+    "expect": "KURK-MSL-20",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "KURK-MSL-20",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "kurkure",
+    "expect": "KURK-MSL-20",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "KURK-MSL-20",
+    "conf": 0.87,
+    "verdict": "ok"
+   },
+   {
+    "raw": "lays classic",
+    "expect": "LAYS-CLS-24",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "LAYS-CLS-24",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "lay's salted chips",
+    "expect": "LAYS-CLS-24",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "LAYS-CLS-24",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "chini 5 kg",
+    "expect": "SUGAR-5",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "SUGAR-5",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "चीनी",
+    "expect": "SUGAR-5",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "SUGAR-5",
+    "conf": 0.86,
+    "verdict": "ok"
+   },
+   {
+    "raw": "india gate basmati",
+    "expect": "RICE-BAS-5",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "RICE-BAS-5",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "basmati chawal 5kg",
+    "expect": "RICE-BAS-5",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "RICE-BAS-5",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata",
+    "expect": "AMBIGUOUS",
+    "kind": "brand-only",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.65,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata ka saman",
+    "expect": "AMBIGUOUS",
+    "kind": "brand-only",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.23,
+    "verdict": "bad"
+   },
+   {
+    "raw": "blue premium detergent powder",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.18,
+    "verdict": "ok"
+   },
+   {
+    "raw": "horlicks 500g",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.12,
+    "verdict": "ok"
+   },
+   {
+    "raw": "haldiram bhujia",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.08,
+    "verdict": "ok"
+   },
+   {
+    "raw": "patanjali dant kanti",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.09,
+    "verdict": "ok"
+   },
+   {
+    "raw": "rin detergent bar",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.15,
+    "verdict": "ok"
+   }
+  ]
+ },
+ "names_only": {
+  "n": 64,
+  "real_items": 57,
+  "auto_matched": 52,
+  "auto_correct": 52,
+  "wrong_or_unsafe": 1,
+  "asked_human_on_real_item": 5,
+  "ambiguous_handled": 1,
+  "ambiguous_n": 2,
+  "not_stocked_ok": 5,
+  "not_stocked_n": 5,
+  "credits_total": 128.0,
+  "wrong_items": [
+   [
+    "tata ka saman",
+    "AMBIGUOUS",
+    "no_match",
+    null
+   ]
+  ],
+  "rows": [
+   {
+    "raw": "parle g",
+    "expect": "PARLEG-GLU-12",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.86,
+    "verdict": "ok"
+   },
+   {
+    "raw": "parleji biscuit",
+    "expect": "PARLEG-GLU-12",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.8,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Parle G gluco 800g",
+    "expect": "PARLEG-GLU-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.96,
+    "verdict": "ok"
+   },
+   {
+    "raw": "पारले जी",
+    "expect": "PARLEG-GLU-12",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.76,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata namak",
+    "expect": "TATA-SALT-1KG",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "conf": 0.82,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Tata salt 1 kg",
+    "expect": "TATA-SALT-1KG",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "conf": 0.99,
+    "verdict": "ok"
+   },
+   {
+    "raw": "टाटा नमक",
+    "expect": "TATA-SALT-1KG",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "TATA-SALT-1KG",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata namk",
+    "expect": "TATA-SALT-1KG",
+    "kind": "typo",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.28,
+    "verdict": "safe"
+   },
+   {
+    "raw": "tata chai gold",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "TATA-TEA-GLD-500",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Tata Tea Gold 500g",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "TATA-TEA-GLD-500",
+    "conf": 1.0,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata tea gld",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "TATA-TEA-GLD-500",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "maggi masala",
+    "expect": "MAGGI-MSL-12",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "MAGGI-MSL-12",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "magi noodles",
+    "expect": "MAGGI-MSL-12",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "MAGGI-MSL-12",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "मैगी",
+    "expect": "MAGGI-MSL-12",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "MAGGI-MSL-12",
+    "conf": 0.79,
+    "verdict": "ok"
+   },
+   {
+    "raw": "maggi 12 wala pack",
+    "expect": "MAGGI-MSL-12",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "MAGGI-MSL-12",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "fortune tel 1 litre",
+    "expect": "FORT-OIL-1L",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "FORT-OIL-1L",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "sunflower oil fortune",
+    "expect": "FORT-OIL-1L",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "FORT-OIL-1L",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "फॉर्च्यून तेल",
+    "expect": "FORT-OIL-1L",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "FORT-OIL-1L",
+    "conf": 0.85,
+    "verdict": "ok"
+   },
+   {
+    "raw": "fortun sunlite",
+    "expect": "FORT-OIL-1L",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "FORT-OIL-1L",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "bisleri pani",
+    "expect": "BISL-1L",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "BISL-1L",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "bislery 1 litre bottle",
+    "expect": "BISL-1L",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "BISL-1L",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "mineral water 1L bisleri",
+    "expect": "BISL-1L",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "BISL-1L",
+    "conf": 0.99,
+    "verdict": "ok"
+   },
+   {
+    "raw": "gud day",
+    "expect": "BRIT-GD-BTR",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "BRIT-GD-BTR",
+    "conf": 0.82,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Britania Gud Day",
+    "expect": "BRIT-GD-BTR",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "BRIT-GD-BTR",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "good day butter cookies",
+    "expect": "BRIT-GD-BTR",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "BRIT-GD-BTR",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "surf excel",
+    "expect": "SURF-EXL-1KG",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "SURF-EXL-1KG",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "sarf excel 1kg",
+    "expect": "SURF-EXL-1KG",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "SURF-EXL-1KG",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "सर्फ एक्सेल",
+    "expect": "SURF-EXL-1KG",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "SURF-EXL-1KG",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "vim bar",
+    "expect": "VIM-BAR-12",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "VIM-BAR-12",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "bartan sabun vim",
+    "expect": "VIM-BAR-12",
+    "kind": "hinglish",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.24,
+    "verdict": "safe"
+   },
+   {
+    "raw": "vim dishwash bar 300g",
+    "expect": "VIM-BAR-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "VIM-BAR-12",
+    "conf": 0.97,
+    "verdict": "ok"
+   },
+   {
+    "raw": "ashirwad atta 10 kg",
+    "expect": "AASH-ATTA-10",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "aashirvaad aata",
+    "expect": "AASH-ATTA-10",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "आटा 10 किलो",
+    "expect": "AASH-ATTA-10",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "wheat flour 10kg aashirvaad",
+    "expect": "AASH-ATTA-10",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.97,
+    "verdict": "ok"
+   },
+   {
+    "raw": "arhar dal",
+    "expect": "TOOR-DAL-1",
+    "kind": "alias",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.32,
+    "verdict": "safe"
+   },
+   {
+    "raw": "toor dal tata sampann",
+    "expect": "TOOR-DAL-1",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "TOOR-DAL-1",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "तूर दाल",
+    "expect": "TOOR-DAL-1",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "TOOR-DAL-1",
+    "conf": 0.86,
+    "verdict": "ok"
+   },
+   {
+    "raw": "amul makhan",
+    "expect": "AMUL-BTR-500",
+    "kind": "hinglish",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.17,
+    "verdict": "safe"
+   },
+   {
+    "raw": "amul butter 500 gm",
+    "expect": "AMUL-BTR-500",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "AMUL-BTR-500",
+    "conf": 0.98,
+    "verdict": "ok"
+   },
+   {
+    "raw": "मक्खन अमूल",
+    "expect": "AMUL-BTR-500",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "AMUL-BTR-500",
+    "conf": 0.86,
+    "verdict": "ok"
+   },
+   {
+    "raw": "red label chai",
+    "expect": "RED-LBL-250",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "RED-LBL-250",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "brooke bond red lable",
+    "expect": "RED-LBL-250",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "RED-LBL-250",
+    "conf": 0.91,
+    "verdict": "ok"
+   },
+   {
+    "raw": "colgate maxfresh",
+    "expect": "COLG-MAX-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "COLG-MAX-12",
+    "conf": 0.94,
+    "verdict": "ok"
+   },
+   {
+    "raw": "colget paste 12 pack",
+    "expect": "COLG-MAX-12",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "COLG-MAX-12",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "lux sabun",
+    "expect": "LUX-SOAP-12",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "LUX-SOAP-12",
+    "conf": 0.89,
+    "verdict": "ok"
+   },
+   {
+    "raw": "lux soft touch soap",
+    "expect": "LUX-SOAP-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "LUX-SOAP-12",
+    "conf": 0.96,
+    "verdict": "ok"
+   },
+   {
+    "raw": "dettol handwash refill",
+    "expect": "DETOL-HW-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "DETOL-HW-12",
+    "conf": 0.96,
+    "verdict": "ok"
+   },
+   {
+    "raw": "detol hand wash",
+    "expect": "DETOL-HW-12",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "DETOL-HW-12",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "kurkure masala munch",
+    "expect": "KURK-MSL-20",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "KURK-MSL-20",
+    "conf": 0.92,
+    "verdict": "ok"
+   },
+   {
+    "raw": "kurkure",
+    "expect": "KURK-MSL-20",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "KURK-MSL-20",
+    "conf": 0.83,
+    "verdict": "ok"
+   },
+   {
+    "raw": "lays classic",
+    "expect": "LAYS-CLS-24",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "LAYS-CLS-24",
+    "conf": 0.88,
+    "verdict": "ok"
+   },
+   {
+    "raw": "lay's salted chips",
+    "expect": "LAYS-CLS-24",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "LAYS-CLS-24",
+    "conf": 0.9,
+    "verdict": "ok"
+   },
+   {
+    "raw": "chini 5 kg",
+    "expect": "SUGAR-5",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.69,
+    "verdict": "safe"
+   },
+   {
+    "raw": "चीनी",
+    "expect": "SUGAR-5",
+    "kind": "devanagari",
+    "status": "matched",
+    "sku": "SUGAR-5",
+    "conf": 0.78,
+    "verdict": "ok"
+   },
+   {
+    "raw": "india gate basmati",
+    "expect": "RICE-BAS-5",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "RICE-BAS-5",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "basmati chawal 5kg",
+    "expect": "RICE-BAS-5",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "RICE-BAS-5",
+    "conf": 0.93,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata",
+    "expect": "AMBIGUOUS",
+    "kind": "brand-only",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.49,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata ka saman",
+    "expect": "AMBIGUOUS",
+    "kind": "brand-only",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.23,
+    "verdict": "bad"
+   },
+   {
+    "raw": "blue premium detergent powder",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.18,
+    "verdict": "ok"
+   },
+   {
+    "raw": "horlicks 500g",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.15,
+    "verdict": "ok"
+   },
+   {
+    "raw": "haldiram bhujia",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.08,
+    "verdict": "ok"
+   },
+   {
+    "raw": "patanjali dant kanti",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.09,
+    "verdict": "ok"
+   },
+   {
+    "raw": "rin detergent bar",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.14,
+    "verdict": "ok"
+   }
+  ]
+ },
+ "embedding_only": {
+  "n": 64,
+  "real_items": 57,
+  "auto_matched": 13,
+  "auto_correct": 13,
+  "wrong_or_unsafe": 0,
+  "asked_human_on_real_item": 44,
+  "ambiguous_handled": 2,
+  "ambiguous_n": 2,
+  "not_stocked_ok": 2,
+  "not_stocked_n": 5,
+  "credits_total": 64.0,
+  "wrong_items": [],
+  "rows": [
+   {
+    "raw": "parle g",
+    "expect": "PARLEG-GLU-12",
+    "kind": "alias",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.58,
+    "verdict": "safe"
+   },
+   {
+    "raw": "parleji biscuit",
+    "expect": "PARLEG-GLU-12",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.63,
+    "verdict": "safe"
+   },
+   {
+    "raw": "Parle G gluco 800g",
+    "expect": "PARLEG-GLU-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "PARLEG-GLU-12",
+    "conf": 0.77,
+    "verdict": "ok"
+   },
+   {
+    "raw": "पारले जी",
+    "expect": "PARLEG-GLU-12",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.46,
+    "verdict": "safe"
+   },
+   {
+    "raw": "tata namak",
+    "expect": "TATA-SALT-1KG",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.57,
+    "verdict": "safe"
+   },
+   {
+    "raw": "Tata salt 1 kg",
+    "expect": "TATA-SALT-1KG",
+    "kind": "clean",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.81,
+    "verdict": "safe"
+   },
+   {
+    "raw": "टाटा नमक",
+    "expect": "TATA-SALT-1KG",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.65,
+    "verdict": "safe"
+   },
+   {
+    "raw": "tata namk",
+    "expect": "TATA-SALT-1KG",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.57,
+    "verdict": "safe"
+   },
+   {
+    "raw": "tata chai gold",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "TATA-TEA-GLD-500",
+    "conf": 0.72,
+    "verdict": "ok"
+   },
+   {
+    "raw": "Tata Tea Gold 500g",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "TATA-TEA-GLD-500",
+    "conf": 0.83,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata tea gld",
+    "expect": "TATA-TEA-GLD-500",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.63,
+    "verdict": "safe"
+   },
+   {
+    "raw": "maggi masala",
+    "expect": "MAGGI-MSL-12",
+    "kind": "alias",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.61,
+    "verdict": "safe"
+   },
+   {
+    "raw": "magi noodles",
+    "expect": "MAGGI-MSL-12",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.59,
+    "verdict": "safe"
+   },
+   {
+    "raw": "मैगी",
+    "expect": "MAGGI-MSL-12",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.52,
+    "verdict": "safe"
+   },
+   {
+    "raw": "maggi 12 wala pack",
+    "expect": "MAGGI-MSL-12",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.63,
+    "verdict": "safe"
+   },
+   {
+    "raw": "fortune tel 1 litre",
+    "expect": "FORT-OIL-1L",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.69,
+    "verdict": "safe"
+   },
+   {
+    "raw": "sunflower oil fortune",
+    "expect": "FORT-OIL-1L",
+    "kind": "alias",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.69,
+    "verdict": "safe"
+   },
+   {
+    "raw": "फॉर्च्यून तेल",
+    "expect": "FORT-OIL-1L",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.54,
+    "verdict": "safe"
+   },
+   {
+    "raw": "fortun sunlite",
+    "expect": "FORT-OIL-1L",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.62,
+    "verdict": "safe"
+   },
+   {
+    "raw": "bisleri pani",
+    "expect": "BISL-1L",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.56,
+    "verdict": "safe"
+   },
+   {
+    "raw": "bislery 1 litre bottle",
+    "expect": "BISL-1L",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.66,
+    "verdict": "safe"
+   },
+   {
+    "raw": "mineral water 1L bisleri",
+    "expect": "BISL-1L",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "BISL-1L",
+    "conf": 0.78,
+    "verdict": "ok"
+   },
+   {
+    "raw": "gud day",
+    "expect": "BRIT-GD-BTR",
+    "kind": "alias",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.57,
+    "verdict": "safe"
+   },
+   {
+    "raw": "Britania Gud Day",
+    "expect": "BRIT-GD-BTR",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.66,
+    "verdict": "safe"
+   },
+   {
+    "raw": "good day butter cookies",
+    "expect": "BRIT-GD-BTR",
+    "kind": "clean",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.7,
+    "verdict": "safe"
+   },
+   {
+    "raw": "surf excel",
+    "expect": "SURF-EXL-1KG",
+    "kind": "alias",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.68,
+    "verdict": "safe"
+   },
+   {
+    "raw": "sarf excel 1kg",
+    "expect": "SURF-EXL-1KG",
+    "kind": "typo",
+    "status": "matched",
+    "sku": "SURF-EXL-1KG",
+    "conf": 0.73,
+    "verdict": "ok"
+   },
+   {
+    "raw": "सर्फ एक्सेल",
+    "expect": "SURF-EXL-1KG",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.6,
+    "verdict": "safe"
+   },
+   {
+    "raw": "vim bar",
+    "expect": "VIM-BAR-12",
+    "kind": "alias",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.65,
+    "verdict": "safe"
+   },
+   {
+    "raw": "bartan sabun vim",
+    "expect": "VIM-BAR-12",
+    "kind": "hinglish",
+    "status": "matched",
+    "sku": "VIM-BAR-12",
+    "conf": 0.72,
+    "verdict": "ok"
+   },
+   {
+    "raw": "vim dishwash bar 300g",
+    "expect": "VIM-BAR-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "VIM-BAR-12",
+    "conf": 0.8,
+    "verdict": "ok"
+   },
+   {
+    "raw": "ashirwad atta 10 kg",
+    "expect": "AASH-ATTA-10",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.71,
+    "verdict": "safe"
+   },
+   {
+    "raw": "aashirvaad aata",
+    "expect": "AASH-ATTA-10",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.56,
+    "verdict": "safe"
+   },
+   {
+    "raw": "आटा 10 किलो",
+    "expect": "AASH-ATTA-10",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.67,
+    "verdict": "safe"
+   },
+   {
+    "raw": "wheat flour 10kg aashirvaad",
+    "expect": "AASH-ATTA-10",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "AASH-ATTA-10",
+    "conf": 0.75,
+    "verdict": "ok"
+   },
+   {
+    "raw": "arhar dal",
+    "expect": "TOOR-DAL-1",
+    "kind": "alias",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.53,
+    "verdict": "safe"
+   },
+   {
+    "raw": "toor dal tata sampann",
+    "expect": "TOOR-DAL-1",
+    "kind": "clean",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.54,
+    "verdict": "safe"
+   },
+   {
+    "raw": "तूर दाल",
+    "expect": "TOOR-DAL-1",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.54,
+    "verdict": "safe"
+   },
+   {
+    "raw": "amul makhan",
+    "expect": "AMUL-BTR-500",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.61,
+    "verdict": "safe"
+   },
+   {
+    "raw": "amul butter 500 gm",
+    "expect": "AMUL-BTR-500",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "AMUL-BTR-500",
+    "conf": 0.78,
+    "verdict": "ok"
+   },
+   {
+    "raw": "मक्खन अमूल",
+    "expect": "AMUL-BTR-500",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.58,
+    "verdict": "safe"
+   },
+   {
+    "raw": "red label chai",
+    "expect": "RED-LBL-250",
+    "kind": "alias",
+    "status": "matched",
+    "sku": "RED-LBL-250",
+    "conf": 0.74,
+    "verdict": "ok"
+   },
+   {
+    "raw": "brooke bond red lable",
+    "expect": "RED-LBL-250",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.6,
+    "verdict": "safe"
+   },
+   {
+    "raw": "colgate maxfresh",
+    "expect": "COLG-MAX-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "COLG-MAX-12",
+    "conf": 0.73,
+    "verdict": "ok"
+   },
+   {
+    "raw": "colget paste 12 pack",
+    "expect": "COLG-MAX-12",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.68,
+    "verdict": "safe"
+   },
+   {
+    "raw": "lux sabun",
+    "expect": "LUX-SOAP-12",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.69,
+    "verdict": "safe"
+   },
+   {
+    "raw": "lux soft touch soap",
+    "expect": "LUX-SOAP-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "LUX-SOAP-12",
+    "conf": 0.78,
+    "verdict": "ok"
+   },
+   {
+    "raw": "dettol handwash refill",
+    "expect": "DETOL-HW-12",
+    "kind": "clean",
+    "status": "matched",
+    "sku": "DETOL-HW-12",
+    "conf": 0.8,
+    "verdict": "ok"
+   },
+   {
+    "raw": "detol hand wash",
+    "expect": "DETOL-HW-12",
+    "kind": "typo",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.69,
+    "verdict": "safe"
+   },
+   {
+    "raw": "kurkure masala munch",
+    "expect": "KURK-MSL-20",
+    "kind": "clean",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.66,
+    "verdict": "safe"
+   },
+   {
+    "raw": "kurkure",
+    "expect": "KURK-MSL-20",
+    "kind": "alias",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.58,
+    "verdict": "safe"
+   },
+   {
+    "raw": "lays classic",
+    "expect": "LAYS-CLS-24",
+    "kind": "clean",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.64,
+    "verdict": "safe"
+   },
+   {
+    "raw": "lay's salted chips",
+    "expect": "LAYS-CLS-24",
+    "kind": "clean",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.63,
+    "verdict": "safe"
+   },
+   {
+    "raw": "chini 5 kg",
+    "expect": "SUGAR-5",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.66,
+    "verdict": "safe"
+   },
+   {
+    "raw": "चीनी",
+    "expect": "SUGAR-5",
+    "kind": "devanagari",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.48,
+    "verdict": "safe"
+   },
+   {
+    "raw": "india gate basmati",
+    "expect": "RICE-BAS-5",
+    "kind": "clean",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.69,
+    "verdict": "safe"
+   },
+   {
+    "raw": "basmati chawal 5kg",
+    "expect": "RICE-BAS-5",
+    "kind": "hinglish",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.74,
+    "verdict": "safe"
+   },
+   {
+    "raw": "tata",
+    "expect": "AMBIGUOUS",
+    "kind": "brand-only",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.54,
+    "verdict": "ok"
+   },
+   {
+    "raw": "tata ka saman",
+    "expect": "AMBIGUOUS",
+    "kind": "brand-only",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.52,
+    "verdict": "ok"
+   },
+   {
+    "raw": "blue premium detergent powder",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.43,
+    "verdict": "safe"
+   },
+   {
+    "raw": "horlicks 500g",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.49,
+    "verdict": "safe"
+   },
+   {
+    "raw": "haldiram bhujia",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.3,
+    "verdict": "ok"
+   },
+   {
+    "raw": "patanjali dant kanti",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "no_match",
+    "sku": null,
+    "conf": 0.37,
+    "verdict": "ok"
+   },
+   {
+    "raw": "rin detergent bar",
+    "expect": "NONE",
+    "kind": "not-stocked",
+    "status": "ask",
+    "sku": null,
+    "conf": 0.58,
+    "verdict": "safe"
+   }
+  ]
+ }
+}
