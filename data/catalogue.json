@@ -1,0 +1,222 @@
+[
+ {
+  "sku": "PARLEG-GLU-12",
+  "name": "Parle-G Gluco Biscuits 800g",
+  "unit": "carton",
+  "price_inr": 480,
+  "aliases": [
+   "parle g",
+   "parle-g",
+   "पारले जी",
+   "parleg"
+  ]
+ },
+ {
+  "sku": "TATA-SALT-1KG",
+  "name": "Tata Salt 1kg",
+  "unit": "carton",
+  "price_inr": 220,
+  "aliases": [
+   "tata namak",
+   "tata salt",
+   "टाटा नमक",
+   "namak tata"
+  ]
+ },
+ {
+  "sku": "TATA-TEA-GLD-500",
+  "name": "Tata Tea Gold 500g",
+  "unit": "carton",
+  "price_inr": 1450,
+  "aliases": [
+   "tata chai",
+   "tata tea",
+   "chai patti tata"
+  ]
+ },
+ {
+  "sku": "MAGGI-MSL-12",
+  "name": "Maggi 2-Minute Masala Noodles 70g (12 pack)",
+  "unit": "carton",
+  "price_inr": 168,
+  "aliases": [
+   "maggi",
+   "maggi masala",
+   "maggi 12 wala",
+   "मैगी"
+  ]
+ },
+ {
+  "sku": "FORT-OIL-1L",
+  "name": "Fortune Sunlite Refined Sunflower Oil 1L",
+  "unit": "carton",
+  "price_inr": 1180,
+  "aliases": [
+   "fortune tel",
+   "fortune oil",
+   "sunflower oil",
+   "फॉर्च्यून तेल"
+  ]
+ },
+ {
+  "sku": "BISL-1L",
+  "name": "Bisleri Mineral Water 1L",
+  "unit": "carton",
+  "price_inr": 140,
+  "aliases": [
+   "bisleri",
+   "pani 1 litre",
+   "bisleri pani"
+  ]
+ },
+ {
+  "sku": "BRIT-GD-BTR",
+  "name": "Britannia Good Day Butter Cookies 600g",
+  "unit": "carton",
+  "price_inr": 620,
+  "aliases": [
+   "good day",
+   "britannia good day",
+   "gud day"
+  ]
+ },
+ {
+  "sku": "SURF-EXL-1KG",
+  "name": "Surf Excel Easy Wash 1kg",
+  "unit": "carton",
+  "price_inr": 1320,
+  "aliases": [
+   "surf excel",
+   "surf",
+   "सर्फ एक्सेल"
+  ]
+ },
+ {
+  "sku": "VIM-BAR-12",
+  "name": "Vim Dishwash Bar 300g (12 pack)",
+  "unit": "carton",
+  "price_inr": 360,
+  "aliases": [
+   "vim bar",
+   "vim",
+   "bartan sabun"
+  ]
+ },
+ {
+  "sku": "AASH-ATTA-10",
+  "name": "Aashirvaad Whole Wheat Atta 10kg",
+  "unit": "bag",
+  "price_inr": 430,
+  "aliases": [
+   "aashirvaad atta",
+   "ashirwad atta",
+   "atta 10 kg",
+   "आटा"
+  ]
+ },
+ {
+  "sku": "TOOR-DAL-1",
+  "name": "Tata Sampann Toor Dal 1kg",
+  "unit": "carton",
+  "price_inr": 1380,
+  "aliases": [
+   "toor dal",
+   "arhar dal",
+   "तूर दाल"
+  ]
+ },
+ {
+  "sku": "AMUL-BTR-500",
+  "name": "Amul Butter 500g",
+  "unit": "carton",
+  "price_inr": 2650,
+  "aliases": [
+   "amul butter",
+   "amul makhan",
+   "मक्खन"
+  ]
+ },
+ {
+  "sku": "RED-LBL-250",
+  "name": "Brooke Bond Red Label Tea 250g",
+  "unit": "carton",
+  "price_inr": 1020,
+  "aliases": [
+   "red label",
+   "red label chai"
+  ]
+ },
+ {
+  "sku": "COLG-MAX-12",
+  "name": "Colgate MaxFresh 150g (12 pack)",
+  "unit": "carton",
+  "price_inr": 1240,
+  "aliases": [
+   "colgate",
+   "colgate paste"
+  ]
+ },
+ {
+  "sku": "LUX-SOAP-12",
+  "name": "Lux Soft Touch Soap 100g (12 pack)",
+  "unit": "carton",
+  "price_inr": 540,
+  "aliases": [
+   "lux",
+   "lux sabun"
+  ]
+ },
+ {
+  "sku": "DETOL-HW-12",
+  "name": "Dettol Handwash Refill 175ml (12 pack)",
+  "unit": "carton",
+  "price_inr": 1560,
+  "aliases": [
+   "dettol handwash",
+   "dettol"
+  ]
+ },
+ {
+  "sku": "KURK-MSL-20",
+  "name": "Kurkure Masala Munch 90g (20 pack)",
+  "unit": "carton",
+  "price_inr": 380,
+  "aliases": [
+   "kurkure",
+   "kurkure masala"
+  ]
+ },
+ {
+  "sku": "LAYS-CLS-24",
+  "name": "Lay's Classic Salted 52g (24 pack)",
+  "unit": "carton",
+  "price_inr": 430,
+  "aliases": [
+   "lays",
+   "lay's",
+   "lays classic"
+  ]
+ },
+ {
+  "sku": "SUGAR-5",
+  "name": "Sugar 5kg",
+  "unit": "bag",
+  "price_inr": 230,
+  "aliases": [
+   "chini",
+   "sugar 5 kg",
+   "चीनी"
+  ]
+ },
+ {
+  "sku": "RICE-BAS-5",
+  "name": "India Gate Basmati Rice 5kg",
+  "unit": "bag",
+  "price_inr": 720,
+  "aliases": [
+   "basmati",
+   "india gate",
+   "chawal basmati"
+  ]
+ }
+]
