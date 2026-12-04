@@ -1,0 +1,56 @@
+{
+ "Sharma Kirana": {
+  "id": "C-101",
+  "language": "hi",
+  "credit_limit": 50000,
+  "outstanding": 12000,
+  "usual": {
+   "PARLEG-GLU-12": 10,
+   "TATA-SALT-1KG": 5
+  }
+ },
+ "Verma Traders": {
+  "id": "C-102",
+  "language": "en",
+  "credit_limit": 80000,
+  "outstanding": 20000,
+  "usual": {
+   "PARLEG-GLU-12": 20,
+   "TATA-SALT-1KG": 10
+  }
+ },
+ "Gupta Stores": {
+  "id": "C-103",
+  "language": "hi",
+  "credit_limit": 30000,
+  "outstanding": 5000,
+  "usual": {
+   "MAGGI-MSL-12": 2,
+   "FORT-OIL-1L": 1,
+   "TATA-SALT-1KG": 4,
+   "TATA-TEA-GLD-500": 2
+  }
+ },
+ "Mehta Mart": {
+  "id": "C-104",
+  "language": "en",
+  "credit_limit": 60000,
+  "outstanding": 10000,
+  "usual": {
+   "BISL-1L": 20,
+   "BRIT-GD-BTR": 8,
+   "SURF-EXL-1KG": 4
+  }
+ },
+ "Rao Supermart": {
+  "id": "C-105",
+  "language": "hi",
+  "credit_limit": 40000,
+  "outstanding": 28000,
+  "usual": {
+   "AASH-ATTA-10": 10,
+   "SUGAR-5": 10,
+   "FORT-OIL-1L": 5
+  }
+ }
+}
