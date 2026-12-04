@@ -1,0 +1,37 @@
+[
+ {
+  "case": "case1_whatsapp_en.txt",
+  "format": "whatsapp_text",
+  "decision": "pending_approval",
+  "credits": 60.0,
+  "usd": 0.0006
+ },
+ {
+  "case": "case2_whatsapp_hinglish.txt",
+  "format": "whatsapp_text",
+  "decision": "needs_clarification",
+  "credits": 52.0,
+  "usd": 0.00052
+ },
+ {
+  "case": "case3_voice_hindi.mp3",
+  "format": "voice_note",
+  "decision": "pending_approval",
+  "credits": 109.0,
+  "usd": 0.00109
+ },
+ {
+  "case": "case4_purchase_order.pdf",
+  "format": "pdf",
+  "decision": "needs_clarification",
+  "credits": 126.0,
+  "usd": 0.00126
+ },
+ {
+  "case": "case5_photo_list.jpg",
+  "format": "photo",
+  "decision": "held_by_rule",
+  "credits": 95.0,
+  "usd": 0.00095
+ }
+]
