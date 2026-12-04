@@ -1,0 +1,43 @@
+<!doctype html><meta charset=utf-8><title>Order Desk</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:0;background:#f4f6f8;color:#14202b}
+header{background:#0b3d2e;color:#fff;padding:14px 24px;font-size:18px}header small{opacity:.75;margin-left:12px;font-size:13px}
+main{display:grid;grid-template-columns:260px 1fr;gap:18px;padding:18px 24px}
+.cases button{display:block;width:100%;text-align:left;margin:0 0 8px;padding:10px;border:1px solid #c9d3dc;background:#fff;border-radius:8px;cursor:pointer;font-size:14px}
+.cases button.on{border-color:#0b7a4f;background:#e6f5ee}
+.card{background:#fff;border:1px solid #d7dfe6;border-radius:10px;padding:14px 16px;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#52667a}
+pre{white-space:pre-wrap;margin:0;font:13px/1.4 ui-monospace,monospace}
+table{border-collapse:collapse;width:100%}td,th{padding:6px 8px;border-bottom:1px solid #e5eaef;text-align:left;font-size:14px}
+.pill{padding:2px 8px;border-radius:10px;font-size:12px;font-weight:600}
+.matched{background:#d9f3e4;color:#0b6b3f}.ask{background:#fff0c9;color:#7a5a00}.no_match{background:#fbdcdc;color:#9a1f1f}.held{background:#e5dcfb;color:#4a2a9a}
+.dec{font-size:20px;font-weight:700}.spin{color:#52667a}
+.wa{background:#dcf8c6;border-radius:10px;padding:10px 12px;max-width:520px;white-space:pre-wrap}
+img.src{max-width:360px;border:1px solid #ccd}
+</style>
+<header>Order Desk <small>WhatsApp orders for Indian distributors · live on SIE · synthetic data, mock approval</small></header>
+<main><div class=cases id=cases></div><div id=out><div class=card>Pick a case. Each click runs the real pipeline: read the input, extract, match, apply rules, draft a reply, guard it.</div></div></main>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+fetch('/api/cases').then(r=>r.json()).then(cs=>{cs.forEach((c,i)=>{const b=document.createElement('button');b.textContent=(i+1)+'. '+c.replace(/^case\d_/,'').replace(/\.\w+$/,'').replace(/_/g,' ');b.id='c'+i;b.onclick=()=>run(i,c);$('#cases').appendChild(b)})});
+function srcHtml(c){const u='/sample/'+c;
+ if(c.endsWith('.jpg'))return '<img class=src src="'+u+'">';
+ if(c.endsWith('.mp3'))return '<audio controls src="'+u+'"></audio>';
+ if(c.endsWith('.pdf'))return '<div>PDF purchase order: '+esc(c)+'</div>';
+ return '<div id=txt>…</div>'}
+async function run(i,c){
+ document.querySelectorAll('.cases button').forEach(b=>b.classList.remove('on'));$('#c'+i).classList.add('on');
+ $('#out').innerHTML='<div class=card><h3>1. Input · '+esc(c)+'</h3>'+srcHtml(c)+'</div><div class="card spin" id=w>Running on SIE: read, extract, match, rules, reply, guard…</div>';
+ if(c.endsWith('.txt'))fetch('/sample/'+c).then(r=>r.text()).then(t=>$('#txt').textContent=t);
+ const r=await (await fetch('/api/run?i='+i)).json();
+ $('#w').remove();
+ let h='<div class=card><h3>2. Text the pipeline read ('+esc(r.format)+')</h3><pre>'+esc(r.raw_text)+'</pre></div>';
+ h+='<div class=card><h3>3. Extracted record</h3><pre>'+esc(JSON.stringify(r.extracted,null,1))+'</pre></div>';
+ h+='<div class=card><h3>4. Catalogue match, per line</h3><table><tr><th>Said</th><th>Qty</th><th>Status</th><th>Matched to</th><th>Conf.</th><th>Why</th></tr>'+
+ (r.lines||[]).map(l=>'<tr><td>'+esc(l.raw)+'</td><td>'+l.qty+'</td><td><span class="pill '+l.status+'">'+l.status+'</span></td><td>'+esc(l.name||'-')+'</td><td>'+l.confidence+'</td><td>'+esc(l.reason)+'</td></tr>').join('')+'</table></div>';
+ h+='<div class=card><h3>5. Decision</h3><div class=dec>'+esc(r.decision)+(r.order_value_inr?' · order ₹'+r.order_value_inr:'')+'</div><div>'+esc(r.reason)+'</div><div style="margin-top:6px;color:#52667a">Approval: '+esc(JSON.stringify(r.approval))+'</div></div>';
+ h+='<div class=card><h3>6. Reply, after the guard check</h3>'+(r.messages||[]).map(m=>'<div class=wa>'+esc(m.text)+'</div><div style="margin-top:6px;color:#52667a">guard: '+esc(m.guard.verdict)+' · internal-data leak: '+m.guard.internal_data_leak+' · released: '+m.guard.released+'</div>').join('')+'</div>';
+ $('#out').insertAdjacentHTML('beforeend',h);window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'});
+}
+</script>
