@@ -44,6 +44,46 @@ The extraction step is shown the catalogue names so it can repair speech and OCR
 - Replies come back in the customer's language. A guard model checks each one, and a regex blocks any leak of internal credit data. A blocked reply is never sent.
 - Every order carries `approval.required = true`. Committing money waits for a person.
 
+## Evaluation: how well does the matcher work?
+
+`python eval/run_eval.py` runs 64 messy item names against the 20-SKU catalogue (57 real items, 2 bare-brand cases, 5 items we do not stock). **I wrote the names myself** (typos, Hinglish, Devanagari, speech-style spellings), each with a known right answer. They are not real customer data and the catalogue is small and synthetic, so read the numbers as a regression test, not as a production accuracy claim. Raw rows are in `eval/results.json`.
+
+| Variant | Auto-matched correctly | Wrong auto-match | Asked a person on a real item | Bare brand asked | Not-stocked item refused |
+|---------|------------------------|------------------|-------------------------------|------------------|--------------------------|
+| Shipped matcher (names + aliases, embedding + reranker) | 57/57 | 0 | 0 | 1/2 | 5/5 |
+| Ablation: names only, no alias list | 52/57 | 0 | 5 | 1/2 | 5/5 |
+| Ablation: embedding only, no reranker | 13/57 | 0 | 44 | 2/2 | 2/5 |
+
+What this says, and does not say:
+- The alias list matters. Dropping it loses 5 auto-matches (those go to a person instead of being guessed). Some eval names overlap the aliases, so the first row is flattered. The names-only row is the stricter test.
+- Without the reranker the same confidence bands almost never clear the bar. That row is not a fair accuracy contest, because the bands were tuned for the blended score. It shows the reranker is what makes auto-matching possible, nothing more.
+- No variant made a wrong auto-match on this set. The set is small, so zero errors is not a proven error rate.
+- One miss in the shipped matcher: "tata ka saman" (a bare brand in a sentence) came back as no_match instead of asking which Tata product. It books nothing, but the reply would be less helpful than it should be.
+- The extractor is shown catalogue names to repair garbled voice and OCR text. I did not measure an ablation without that hint, so I make no claim about how much it helps.
+
+## Cost per order
+
+`python eval/cost.py` adds up the `credits_charged` that SIE returns for every call while it processes each demo case end to end (extraction, matching, reply, guard). One credit is $0.00001 ([SIE Cloud FAQ](https://superlinked.com/docs/cloud/faq)).
+
+| Case | Format | Credits | USD |
+|------|--------|---------|-----|
+| 1 | English text | 60 | $0.00060 |
+| 2 | Hinglish text | 52 | $0.00052 |
+| 3 | Hindi voice note | 109 | $0.00109 |
+| 4 | PDF | 126 | $0.00126 |
+| 5 | Photo | 95 | $0.00095 |
+| Mean | | 88 | $0.00088 |
+
+That is under a tenth of a US cent per order on SIE Serverless at today's rate book. It excludes the one-time catalogue embedding, hosting and the WhatsApp Business API fees, which I did not price.
+
+## Market and business context
+
+- **Who buys.** India has roughly 13 to 14 million kirana stores, and about 85 to 90 percent of mass grocery retail is still traditional trade ([Redseer, March 2026](https://redseer.com/digests/rethinking-fmcg-market-in-indias-hybrid-retail-economy/)). The government describes 1.4 crore (14 million) kiranas and is pushing FMCG procurement online through DigiDukaan ([PIB, 12 June 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272311&lang=1&reg=3)).
+- **Who serves them.** Brands reach those shops through distributors. Hindustan Unilever's own distribution presentation lists 3,000+ distributors for its network alone ([HUL](https://www.hul.co.in/files/origin/f08a742979752ed3e6a3d43e88577702ce6baef4.pdf/HUL-CD-Presentation-Final.pdf)). Each of them takes orders from many small shops.
+- **Where orders arrive.** WhatsApp is the default business channel in India. Meta India says over 2 lakh small businesses use click-to-WhatsApp ads ([The Hindu BusinessLine, April 2025](https://www.thehindubusinessline.com/companies/over-2-lakh-smbs-in-india-use-whatsapp-ads-to-reach-customers-ravi-garg-director-business-messaging-meta-india/article69505553.ece)), and WhatsApp's India business is a large, regulated market ([TechCrunch, December 2025](https://techcrunch.com/2025/12/14/whatsapps-biggest-market-is-becoming-its-toughest-test/)).
+- **Existing products.** Udyant, VIKMO and Shopap already sell WhatsApp order intake to distributors (see above). This repo does not claim to beat them. It is an open, inspectable reference.
+- **Business model (my hypothesis, not researched).** A distributor would pay a monthly fee per desk. At under $0.001 of inference per order, model cost is not the constraint. Integration with each distributor's billing system and getting the catalogue clean are the real costs, and I have not tested either.
+
 ## Run it
 
 ```bash
@@ -54,8 +94,10 @@ pip install gtts reportlab pillow
 python samples/make_samples.py   # builds the voice, PDF and photo inputs
 python orderdesk.py samples/case*
 pytest -q test_e2e.py
+python eval/run_eval.py   # matcher eval and ablation
+python eval/cost.py       # credits per demo order
 ```
 
 ## License
 
-MIT. See LICENSE.
+MIT, Copyright (c) 2026 Gaurav Jain. See LICENSE.
