@@ -35,7 +35,7 @@ The closest products I found are WhatsApp order-intake tools for Indian distribu
 | Rerank and confidence | `score` | `Qwen/Qwen3-Reranker-4B` | line 78 |
 | Outbound message guard | `chat_completions` | `Qwen/Qwen3Guard-Gen-4B` | line 164 |
 
-All seven calls go through one `SIEClient` (`orderdesk.py` line 25). In the demo video every case runs the live SIE pipeline: the panel says "Running on SIE: read, extract, match, rules, reply, guard" and the bottom captions read "Live on SIE, case N of 5" from 0:00 to 1:15.
+All seven call sites go through one `SIEClient` (`orderdesk.py` line 25). In the demo video every case runs the live SIE pipeline: the panel says "Running on SIE: read, extract, match, rules, reply, guard" and the bottom captions read "Live on SIE, case N of 5" from 0:00 to 1:20, with the SIE models named in each caption.
 
 The extraction step is shown the catalogue names so it can repair speech and OCR garbling, and the matcher then scores every line on its own. Confidence is `0.75 * reranker + 0.25 * embedding similarity`. At 0.72 or above the line is matched. Between 0.40 and 0.72 the agent asks. Below 0.40 it reports no match. A bare brand that several products share always asks.
 
