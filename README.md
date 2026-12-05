@@ -25,15 +25,17 @@ The closest products I found are WhatsApp order-intake tools for Indian distribu
 
 ## How it uses SIE
 
-| Step | SIE model |
-|------|-----------|
-| Voice note to text | `openai/whisper-large-v3-turbo` |
-| Photo to text | `lightonai/LightOnOCR-3-4B` |
-| PDF to text | `docling` |
-| Text to typed JSON record, and reply drafting | `Qwen/Qwen3.8-27B-FP8` |
-| Candidate retrieval (dense) | `BAAI/bge-m3` |
-| Rerank and confidence | `Qwen/Qwen3-Reranker-4B` |
-| Outbound message guard | `Qwen/Qwen3Guard-Gen-4B` |
+| Step | SIE call | SIE model | Where (`orderdesk.py`) |
+|------|----------|-----------|------------------------|
+| Voice note to text | `extract` | `openai/whisper-large-v3-turbo` | line 44 |
+| Photo to text | `extract` | `lightonai/LightOnOCR-3-4B` | line 47 |
+| PDF to text | `extract` | `docling` | line 50 |
+| Text to typed JSON record, and reply drafting | `chat_completions` | `Qwen/Qwen3.8-27B-FP8` | `llm()` line 54-57, used by extraction (line 121) and `reply()` (line 152) |
+| Catalogue embeddings and candidate retrieval (dense) | `encode` | `BAAI/bge-m3` | lines 35 (catalogue) and 74 (query) |
+| Rerank and confidence | `score` | `Qwen/Qwen3-Reranker-4B` | line 78 |
+| Outbound message guard | `chat_completions` | `Qwen/Qwen3Guard-Gen-4B` | line 164 |
+
+All seven calls go through one `SIEClient` (`orderdesk.py` line 25). In the demo video every case runs the live SIE pipeline: the panel says "Running on SIE: read, extract, match, rules, reply, guard" and the bottom captions read "Live on SIE, case N of 5" from 0:00 to 1:15.
 
 The extraction step is shown the catalogue names so it can repair speech and OCR garbling, and the matcher then scores every line on its own. Confidence is `0.75 * reranker + 0.25 * embedding similarity`. At 0.72 or above the line is matched. Between 0.40 and 0.72 the agent asks. Below 0.40 it reports no match. A bare brand that several products share always asks.
 
